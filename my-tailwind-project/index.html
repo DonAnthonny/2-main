@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tailwind 4 + HTML Project</title>
+    <!-- پروتوتایپ سریع: Tailwind CDN -->
+<script src="https://cdn.tailwindcss.com"></script>
+
+<!-- گزینه: می‌تونی متغیرهای سفارشی هم اینجا تعریف کنی -->
+<script>
+  // اضافه کردن رنگ‌های دلخواه به runtime
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          'brand-blue': '#0ea5e9',
+          'brand-var': 'var(--color-blue-600)'
+        }
+      }
+    }
+  }
+</script>
+
+  </head>
+  <body class="">
+    <h1 class=" font-bold text-[#00f7ff]">hello</h1>
+    <div >
+      <div class="p-4">
+        <div>
+          <img class="bg-amber-500" src="./image/logo.png"  alt="logo" class="w-32 h-auto">
+        </div>
+      </div>
+ 
+    </div>
+
+
+
+    <main class=" "></main>
+    <footer></footer>
+
+  </body>
+  
+</html>
